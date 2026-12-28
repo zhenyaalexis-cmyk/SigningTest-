@@ -1,0 +1,7 @@
+workflows:
+  android-build:
+    instance_type: linux_x2
+    scripts:
+      - ./gradlew assembleDebug
+    artifacts:
+      - app/build/outputs/**/*.apk
